@@ -16,7 +16,7 @@
 在这个项目以及整本书中，我们将会使用TypeScript。TypeScript是JavaScript ES6的一个超集。我们在这个章节中并不会非常深入地讨论TypeScript，但是如果你对ES5（现在主流的JavaScript标准）/ES6（ES2015，未来的JavaScript标准）比较熟悉的话，理解这一章节不会有什么问题。我们将会在后面的章节对TypeScript做详细的讨论，因此对于一些新的语法感到困惑也不必担心。
 
 # 开始我们的应用
-## TypeScript
+## TypeScript的安装
 要使用TypeScript，你需要安装Node.js。安装Node.js有很多方法，你可以去[Node.js](https://nodejs.org/en/download/)的官网查看.
 > Note:是不是一定要使用TypeScript？这倒不一定，但是我们建议还是使用TypeScript。Angular2的确有ES5的API，但是Angular2本身是用TypeScript写的并且大多数开发者也都在用。我们使用TypeScript是因为在Angular2中它更加方便简单。
 
@@ -28,3 +28,15 @@
 
 
 > Warn：本书所有的命令行都是在Linux/OS X环境下的，我们推荐你安装[Cygwin](https://www.cygwin.com/),这样就能在windows下使用和Linux/OS X中一样的命令了。不想安装Cygwin也可以，我会在需要注意的地方标注windows下需要使用什么命令来达到相同的效果。
+
+## 样例项目
+现在你已经有了开发环境，那我们就开始写第一个Angular2应用，打开本书附带的代码，在控制台中进入到first_app/angular2-reddit-base这个目录中
+
+`$cd first_app/angular2-reddit-base`
+
+>Note:cd代表change directory，你在Mac下还可以用这样的方法：
+1. 打开Terminal
+2. 输入cd，不要按回车键
+3. 在Finder中找到angular2-reddit-base这个文件夹，拖到Terminal中
+4. 按下回车键，这样你就进入了这个目录
+
