@@ -25,5 +25,6 @@
 `$npm install -g typescript`
 
 > Note:ng-book2中的命令是`npm install -g 'typescript@1.9.0-dev.20160409' `，经测试该命令行安装失败。这里的-g是全局安装的意思，typescript将会被安装到根目录中，使用的时候需要用require命令。相对的还有本地安装，本地安装时你要先建一个工程目录，在该目录下打开控制台，然后输入`npm install typescript`，在这个目录下就会出现一个node_modules的子目录，所有通过npm安装到本地的库、依赖包等都会出现在这个目录中。npm是Node.js的一部分，如果你发现你安装完Node.js之后没有npm，那么检查一下你下的Node.js版本，确保其中包含了npm。
-<br>
+
+
 > Warn：本书所有的命令行都是在Linux/OS X环境下的，我们推荐你安装[Cygwin](https://www.cygwin.com/),这样就能在windows下使用和Linux/OS X中一样的命令了。不想安装Cygwin也可以，我会在需要注意的地方标注windows下需要使用什么命令来达到相同的效果。
