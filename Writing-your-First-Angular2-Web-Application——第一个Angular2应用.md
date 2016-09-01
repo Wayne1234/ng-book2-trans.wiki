@@ -49,3 +49,28 @@
 `$npm install`
 
 >Note：我们在配置文件中已经写了本工程需要的所有依赖，npm install命令会让npm去配置文件中查找我们的工程需要哪些包，然后会将这些包下载到node_modules中，后面我们会讲这些配置文件是如何写的，现在你只需要关注Angular2本身即可。
+
+在根目录下创建一个index.html文件，然后添加下面这些代码：
+
+`
+<!doctype html>
+<html>
+<head>
+    <title>Angular 2 - Simple Reddit</title>
+</head>
+<body>
+</body>
+</html>
+`
+
+你的angular2-reddit-base目录应该有下面这些文件：
+`
+|-- README.md            // A helpful readme
+|-- index.html           // Your index file
+|-- index-full.html      // Sample index file
+|-- node_modules/        // installed dependencies
+|-- package.json         // npm configuration
+|-- resources/           // images etc.
+|-- styles.css           // stylesheet
+|-- tsconfig.json        // compiler configuration
+|-- tslint.json          // code-style guidelines`
