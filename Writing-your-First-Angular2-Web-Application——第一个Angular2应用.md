@@ -75,4 +75,5 @@
 |-- tsconfig.json        // 编译配置文件
 |-- tslint.json          // 代码风格标准```
 
-Angular2本身依赖以下这些js文件，我们需要在index.html中引入：
+
+##Angular2的依赖
