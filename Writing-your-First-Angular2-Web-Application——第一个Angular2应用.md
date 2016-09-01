@@ -35,6 +35,7 @@
 `$cd first_app/angular2-reddit-base`
 
 >Note:cd代表change directory，你在Mac下还可以用这样的方法：
+
 > 1. 打开Terminal
 
 > 2. 输入cd，不要按回车键
