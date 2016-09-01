@@ -20,4 +20,5 @@
 要使用TypeScript，你需要安装Node.js。安装Node.js有很多方法，你可以去[Node.js](https://nodejs.org/en/download/)的官网查看.
 > 是不是一定要使用TypeScript？这倒不一定，但是我们建议还是使用TypeScript。Angular2的确有ES5的API，但是Angular2本身是用TypeScript写的并且大多数开发者也都在用。我们使用TypeScript是因为在Angular2中它更加方便简单。
 
-你装好
+你安装好Node.js之后，下一步就是安装TypeScript，确保你安装的Node.js是1.7版本或者更高的。安装TypeScript请输入下面的命令：
+`$npm install -g typescript`
