@@ -73,7 +73,8 @@
 |-- resources/           // 资源文件，包含图片，字体等
 |-- styles.css           // css样式
 |-- tsconfig.json        // 编译配置文件
-|-- tslint.json          // 代码风格标准```
+|-- tslint.json          // 代码风格标准
+```
 
 
 ##Angular2的依赖
