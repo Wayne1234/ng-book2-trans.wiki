@@ -87,9 +87,15 @@ Angular2依赖以下这些js文件：
 
 添加以下代码到你的index.html文件中：
 ```
-    <script src="node_modules/es6-shim/es6-shim.js"></script>
-    <script src="node_modules/zone.js/dist/zone.js"></script>
-    <script src="node_modules/reflect-metadata/Reflect.js"></script>
-    <script src="node_modules/systemjs/dist/system.src.js"></script>
+<script src="node_modules/es6-shim/es6-shim.js"></script>
+<script src="node_modules/zone.js/dist/zone.js"></script>
+<script src="node_modules/reflect-metadata/Reflect.js"></script>
+<script src="node_modules/systemjs/dist/system.src.js"></script>
 ```
 
+>Note:注意到这些js文件都是从node_modules中加载的，npm install之后就会有这个文件夹，如果你没有这个文件夹，请确保你在输入npm install时，你所在的目录是angular2-reddit-base这个目录。
+
+##ES6 Shim
+Shim即垫片的意思，ES6提供了很多垫片使得现在的大多数JavaScript引擎尽可能符合ECMAScript 6标准。当然对于较新版本的Safari，Chrome浏览器等，Shim是不需要的，但是对于一些老版本的IE则是必须的。
+
+>Note：shim究竟是什么？可能你听说过shims和polyfills这两个概念，Shim是使得多种浏览器行为一致的代码。可以查看[ES6 Compatibility Table](https://kangax.github.io/compat-table/es6/)，并不是每一个浏览器都完整支持所有的ES6特性，使用不同的Shims可以让我们在不同浏览器中调用统一的方法。关于polyfills和shims的区别可以查看：[What is the difference between a shim and a polyfill](http://www.2ality.com/2011/12/shim-vs-polyfill.html)
