@@ -35,8 +35,8 @@
 `$cd first_app/angular2-reddit-base`
 
 >Note:cd代表change directory，你在Mac下还可以用这样的方法：
-1. 打开Terminal
-2. 输入cd，不要按回车键
-3. 在Finder中找到angular2-reddit-base这个文件夹，拖到Terminal中
-4. 按下回车键，这样你就进入了这个目录
+> 1. 打开Terminal
+> 2. 输入cd，不要按回车键
+> 3. 在Finder中找到angular2-reddit-base这个文件夹，拖到Terminal中
+> 4. 按下回车键，这样你就进入了这个目录
 
