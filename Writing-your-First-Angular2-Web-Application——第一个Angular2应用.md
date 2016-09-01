@@ -52,7 +52,7 @@
 
 在根目录下创建一个index.html文件，然后添加下面这些代码：
 
-`
+```
 <!doctype html>
 <html>
 <head>
@@ -61,10 +61,10 @@
 <body>
 </body>
 </html>
-`
+```
 
 你的angular2-reddit-base目录应该有下面这些文件：
-`
+```
 |-- README.md            // A helpful readme
 |-- index.html           // Your index file
 |-- index-full.html      // Sample index file
@@ -73,4 +73,4 @@
 |-- resources/           // images etc.
 |-- styles.css           // stylesheet
 |-- tsconfig.json        // compiler configuration
-|-- tslint.json          // code-style guidelines`
+|-- tslint.json          // code-style guidelines```
