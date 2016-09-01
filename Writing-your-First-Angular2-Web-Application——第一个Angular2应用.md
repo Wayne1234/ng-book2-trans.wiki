@@ -133,4 +133,26 @@ Angular本身是用TypeScript写的，并且它为添加metadata提供了注解�
 <link rel="stylesheet" type="text/css" href="styles.css">
 ```
 
+# 第一个TypeScript文件
+现在我们创建第一个TypeScript文件。在根目录下新建一个名为app.ts的文件，并且添加以下内容：
 
+>Note：注意到我们的TypeScript文件的后缀是.ts而不是.js，这是因为我们的浏览器还不能够解析TypeScript文件，我们需要将.ts文件编译成.js才能使用。
+
+```
+import { bootstrap } from "@angular/platform-browser-dynamic";
+import { Component } from "@angular/core";
+
+@Component({
+    selector: 'hello-world',
+    template: `
+<div>
+Hello world
+</div>
+ `
+})
+class HelloWorld {
+}
+bootstrap(HelloWorld);
+```
+这个代码片段可能一开始会看起来有点可怕，但是不用担心，我们将会一步步分析这段代码。
+TypeScript是一种类型化的JavaScript。为了在浏览器中使用Angular，我们需要告诉TypeScript的编译器去哪儿找这些类型文件
