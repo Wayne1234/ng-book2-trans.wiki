@@ -18,10 +18,12 @@
 # 开始我们的应用
 ## TypeScript
 要使用TypeScript，你需要安装Node.js。安装Node.js有很多方法，你可以去[Node.js](https://nodejs.org/en/download/)的官网查看.
-> 是不是一定要使用TypeScript？这倒不一定，但是我们建议还是使用TypeScript。Angular2的确有ES5的API，但是Angular2本身是用TypeScript写的并且大多数开发者也都在用。我们使用TypeScript是因为在Angular2中它更加方便简单。
+> Note:是不是一定要使用TypeScript？这倒不一定，但是我们建议还是使用TypeScript。Angular2的确有ES5的API，但是Angular2本身是用TypeScript写的并且大多数开发者也都在用。我们使用TypeScript是因为在Angular2中它更加方便简单。
 
 你安装好Node.js之后，下一步就是安装TypeScript，确保你安装的Node.js是1.7版本或者更高的。安装TypeScript请打开控制台输入下面的命令：
 
 `$npm install -g typescript`
 
-> ng-book2中的命令是`npm install -g 'typescript@1.9.0-dev.20160409' `，经测试该命令行安装失败。这里的-g是全局安装的意思，typescript将会被安装到根目录中，使用的时候需要用require命令。相对的还有本地安装，本地安装时你要先建一个工程目录，在该目录下打开控制台，然后输入`npm install typescript`，在这个目录下就会出现一个node_modules的子目录，所有通过npm安装到本地的库、依赖包等都会出现在这个目录中。
+> Note:ng-book2中的命令是`npm install -g 'typescript@1.9.0-dev.20160409' `，经测试该命令行安装失败。这里的-g是全局安装的意思，typescript将会被安装到根目录中，使用的时候需要用require命令。相对的还有本地安装，本地安装时你要先建一个工程目录，在该目录下打开控制台，然后输入`npm install typescript`，在这个目录下就会出现一个node_modules的子目录，所有通过npm安装到本地的库、依赖包等都会出现在这个目录中。npm是Node.js的一部分，如果你发现你安装完Node.js之后没有npm，那么检查一下你下的Node.js版本，确保其中包含了npm。
+
+> Warn：本书所有的命令行都是在Linux/OS X环境下的，我们推荐你安装[Cygwin](https://www.cygwin.com/),这样就能在windows下使用和Linux/OS X中一样的命令了。不想安装Cygwin也可以，我会在需要注意的地方标注windows下需要使用什么命令来达到相同的效果。
