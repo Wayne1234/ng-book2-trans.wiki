@@ -76,5 +76,20 @@
 |-- tslint.json          // 代码风格标准
 ```
 
-
 ##Angular2的依赖
+Angular2依赖以下这些js文件：
+* es6-shim
+* zone.js
+* reflect-metadata
+* SystemJS
+
+>Warn:你不必深入理解这些依赖，但是你需要将这些文件引入到你的index.html文件中，如果你不想了解这些依赖的话就直接跳过好了。
+
+添加以下代码到你的index.html文件中：
+```
+    <script src="node_modules/es6-shim/es6-shim.js"></script>
+    <script src="node_modules/zone.js/dist/zone.js"></script>
+    <script src="node_modules/reflect-metadata/Reflect.js"></script>
+    <script src="node_modules/systemjs/dist/system.src.js"></script>
+```
+
