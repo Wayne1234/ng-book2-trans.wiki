@@ -65,12 +65,14 @@
 
 你的angular2-reddit-base目录应该有下面这些文件：
 ```
-|-- README.md            // A helpful readme
-|-- index.html           // Your index file
-|-- index-full.html      // Sample index file
-|-- node_modules/        // installed dependencies
-|-- package.json         // npm configuration
-|-- resources/           // images etc.
-|-- styles.css           // stylesheet
-|-- tsconfig.json        // compiler configuration
-|-- tslint.json          // code-style guidelines```
+|-- README.md            // 有用的README帮助文件
+|-- index.html           // 你刚刚创建的index.html
+|-- index-full.html      // 样例index.html文件
+|-- node_modules/        // 安装的所有依赖
+|-- package.json         // npm配置文件
+|-- resources/           // 资源文件，包含图片，字体等
+|-- styles.css           // css样式
+|-- tsconfig.json        // 编译配置文件
+|-- tslint.json          // 代码风格标准```
+
+Angular2本身依赖以下这些js文件，我们需要在index.html中引入：
