@@ -17,3 +17,4 @@
 
 # 开始我们的应用
 ## TypeScript
+要使用TypeScript，你需要安装Node.js。安装Node.js有很多方法，你可以去[Node.js](https://nodejs.org/download/)的官网查看
