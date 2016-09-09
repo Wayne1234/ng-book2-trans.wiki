@@ -128,7 +128,7 @@ Angular本身是用TypeScript写的，并且它为添加metadata提供了注解�
 ```
 
 ##添加CSS
-在<head>中添加如下代码即可，我们使用[Semantic UI](http://www.semantic-ui.cn/introduction/getting-started.html)，Semantic UI是一个CSS框架，类似于Foundation和Twitter的Bootstrap，在resources文件夹中有这个css文件。
+在\<head>中添加如下代码即可，我们使用[Semantic UI](http://www.semantic-ui.cn/introduction/getting-started.html)，Semantic UI是一个CSS框架，类似于Foundation和Twitter的Bootstrap，在resources文件夹中有这个css文件。
 ```
 <link rel="stylesheet" type="text/css" href="resources/vendor/semantic.min.css">
 <link rel="stylesheet" type="text/css" href="styles.css">
