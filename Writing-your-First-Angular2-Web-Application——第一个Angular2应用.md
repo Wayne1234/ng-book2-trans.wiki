@@ -11,8 +11,6 @@
 
 ![First_app_completed](https://raw.githubusercontent.com/Wayne1234/pics-for-wiki/master/first_app_completed.png)
 
-<center>完成后的应用</center>
-
 
 操作说明：用户在上方两个输入框中填写文章的标题和链接，点击submit，然后用户就可以给这个文章点赞或者点反对。每一篇文章都有一个分数，我们觉得有用的文章就可以点赞。
 
