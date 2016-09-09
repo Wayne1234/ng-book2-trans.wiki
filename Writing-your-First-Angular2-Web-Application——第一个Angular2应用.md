@@ -156,4 +156,9 @@ class HelloWorld {
 bootstrap(HelloWorld);
 ```
 这个代码片段可能一开始会看起来有点可怕，但是不用担心，我们将会一步步分析这段代码。
-TypeScript是一种类型化的JavaScript。为了在浏览器中使用Angular，我们需要告诉TypeScript的编译器去哪儿找这些类型文件
+TypeScript是一种类型化的JavaScript。为了在浏览器中使用Angular，我们需要告诉TypeScript的编译器去哪儿找这些类型文件。文件开头的申明指出了类型文件（后缀名为d.ts）的路径。
+
+> 当使用一个外部JavaScript库时，就需要使用一个声明文件（declaration file：.d.ts）来描述这个库中各个函数的接口等等，如果你不理解这个部分也没有关系，一般来讲很多常用的库都已经有人写好了相应的d.ts文件，而且自己写d.ts文件也不是很麻烦，可以查看typescript官方网站了解更多内容。
+
+import这个关键词定义了我们将要使用的组件，我们在这个文件中引入了两个组件：Component和bootstrap。我们从“@angular/core”中引入Component组件。这个“@angular/core”就告诉了编译器去哪儿查找这个依赖项。类似的，我们从“@angular/platform-browser-dynamic”中引入了bootstrap组件。
+注意到，这个import语句的形式是import{things} from wherever。在{things}这个部分，我们所做的部分被称为解构，解构是ES6提供的一个特性，我们后面会有更详细的讨论。（可以参见阮一峰的ES6教程中关于解构的这一章节做一个初步的了解：[ECMAScript6：变量的解构赋值](http://es6.ruanyifeng.com/?search=%E8%A7%A3%E6%9E%84&x=0&y=0#docs/destructuring)）
