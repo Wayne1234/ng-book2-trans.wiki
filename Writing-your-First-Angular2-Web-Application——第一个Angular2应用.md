@@ -11,6 +11,8 @@
 
 ![First_app_completed](https://raw.githubusercontent.com/Wayne1234/pics-for-wiki/master/first_app_completed.png)
 
+完成后的应用
+
 操作说明：用户在上方两个输入框中填写文章的标题和链接，点击submit，然后用户就可以给这个文章点赞或者点反对。每一篇文章都有一个分数，我们觉得有用的文章就可以点赞。
 
 在这个项目以及整本书中，我们将会使用TypeScript。TypeScript是JavaScript ES6的一个超集。我们在这个章节中并不会非常深入地讨论TypeScript，但是如果你对ES5（现在主流的JavaScript标准）/ES6（ES2015，未来的JavaScript标准）比较熟悉的话，理解这一章节不会有什么问题。我们将会在后面的章节对TypeScript做详细的讨论，因此对于一些新的语法感到困惑也不必担心。
