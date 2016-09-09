@@ -1,5 +1,5 @@
 # Reddit的简单模仿
-在这一章中，我们将会构建这样一个应用：它允许用户在我们的Web应用中发布一篇文章，包括标题和链接，用户可以对这些发布的文章投票。这和早期的Reddit或者Product Hunt这两个网站有点像。
+在这一章中，我们将会构建这样一个应用：它允许用户在我们的Web应用中发布一篇文章，包括标题和链接，用户可以对这些发布的文章投票。这和早期的[Reddit](https://www.reddit.com/)或者[Product Hunt](https://www.producthunt.com/)这两个网站有点像。
 通过这个简单的应用，我们将会学习到Anuglar2的主要精华部分，包括以下：
 * 自定义组件
 * 接收用户表单输入
@@ -9,7 +9,7 @@
 完成本应用你将会对如何构建一个Angular2有一个不错的了解。
 这是该应用完成后的截图：
 
-//TODO：insert pic
+![First_app_completed](https://raw.githubusercontent.com/Wayne1234/pics-for-wiki/master/first_app_completed.png)
 
 操作说明：用户在上方两个输入框中填写文章的标题和链接，点击submit，然后用户就可以给这个文章点赞或者点反对。每一篇文章都有一个分数，我们觉得有用的文章就可以点赞。
 
