@@ -133,12 +133,43 @@ inject([SpotifyService, MockBackend], fakeAsync((spotifyService, mockBackend) =>
    ...
 }));
 ```
+我们有两个变量：spotifyService和mockBackend。第一个是一个SpotifyService的一个混合实例，第二个是MockBackend类的实例。注意到传入的参数（spotifyService，mockBackend）是在注入函数的第一个声明数组中规定的注入的类
 
+//TO DO这里有点难翻译
 
+现在我们已经设置好了注入上下文，我们可以开始写真正的测试了。我们先声明一个res变量，这个变量最终会获取到Http call的返回内容。代码如下：
 
+```
+var res
+mockBackend.connections.subscribe(c=>{...});
+```
+这里，无论什么时候，只要模拟后端建立了新的连接，都会被通知到。
+我们想要验证SpotifyService根据给定的TRACK_ID调用的是正确的URL，因此我们要做的就是验证程序运行时的URL就是我们所期望的URL。如何获取URL？假设某个连接是c，我们可以从c.request.url里面得到。因此我们的c.request.url就应该是字符串：'https://api.spotify.com/v1/tracks/TRACK_ID'
+```
+expect(c.request.url).toBe('https://api.spotify.com/v1/tracks/TRACK_ID');
+```
+当我们的测试运行的时候，如果请求的URL不匹配的话，这个测试就会fail。
+既然我们已经验证了我们的URL是正确的，我们接下来就要返回一个响应。我们可以通过创建一个新的ResponseOptions实例来完成这个。这里我们来验证它会返回一个JSON字符串：{"name":"felipe"}作为响应体。
 
+```
+let response = new ResponseOptions({body: '{"name": "felipe"}'});
+```
+最后我们把连接的response换成一个我们创建的ResponseOptions实例。
 
+```
+c.mockRespond(new Response(response));
+```
+>Note:一个有趣的事情，subscribe的回调函数可以相当复杂，你可以根据URL，query的变量的不同，做一些条件分支，或者其他任何你可以从request对象中获取的信息。
+>这使我们能够编写测试几乎每一个可能的情况下，我们的代码可能会遇到。
 
+现在我们已经设置好了一切东西，只需要用TRACK_ID作为参数来调用getTrack方法，同时追踪res变量的响应内容。
+```
+spotifyService.getTrack('TRACK_ID').subscribe((_res) => {
+   res = _res;
+});
+```
+
+如果我们在这里就结束了我们的测试，我们就需要等待HTTP调用，
 #测试组件的路由
 
 
